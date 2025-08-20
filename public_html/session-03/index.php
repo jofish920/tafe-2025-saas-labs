@@ -27,12 +27,6 @@
         <li><a href="experiments/exp-02.php">Experiment 02</a></li>
         <li><a href="experiments/exp-03.php">Experiment 03</a></li>
         <li><a href="experiments/exp-04.php">Experiment 04</a></li>
-        <li><a href="experiments/exp-05.php">Experiment 05</a></li>
-        <li><a href="experiments/exp-06.php">Experiment 06</a></li>
-        <li><a href="experiments/exp-07.php">Experiment 07</a></li>
-        <li><a href="experiments/exp-08.php">Experiment 08</a></li>
-        <li><a href="experiments/exp-09.php">Experiment 09</a></li>
-        <li><a href="experiments/exp-10.php">Experiment 10</a></li>
     </ul>
 </body>
 </html>
